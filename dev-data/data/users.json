@@ -1,0 +1,72 @@
+[
+  {
+    "_id": "60c72b2f9b1d8b2d888f4101",
+    "name": "Sophie Becker",
+    "email": "sophie@example.com",
+    "role": "user",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "age": 28,
+    "gender": "female",
+    "photo": "user-1.jpg",
+    "isProfileCompleted": true,
+    "interests": ["photography", "hiking", "cooking"]
+  },
+  {
+    "_id": "60c72b2f9b1d8b2d888f4102",
+    "name": "Jonas Schmedtmann",
+    "email": "jonas@example.com",
+    "role": "admin",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "age": 32,
+    "gender": "male",
+    "photo": "user-2.jpg",
+    "isProfileCompleted": true,
+    "interests": ["coding", "surfing", "design"]
+  },
+  {
+    "_id": "60c72b2f9b1d8b2d888f4103",
+    "name": "Laura Weber",
+    "email": "laura@example.com",
+    "role": "user",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "age": 25,
+    "gender": "female",
+    "photo": "user-3.jpg",
+    "isProfileCompleted": false,
+    "interests": ["yoga", "traveling"]
+  },
+  {
+    "_id": "60c72b2f9b1d8b2d888f4104",
+    "name": "Michael Schmidt",
+    "email": "michael@example.com",
+    "role": "user",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "age": 41,
+    "gender": "male",
+    "photo": "user-4.jpg",
+    "isProfileCompleted": true,
+    "interests": ["bouldering", "coffee", "music"]
+  },
+  {
+    "_id": "60c72b2f9b1d8b2d888f4105",
+    "name": "Emma Fischer",
+    "email": "emma@example.com",
+    "role": "guide",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "age": 29,
+    "gender": "female",
+    "photo": "user-5.jpg",
+    "isProfileCompleted": true,
+    "interests": ["hiking", "camping", "fitness"]
+  },
+  {
+    "_id": "60c72b2f9b1d8b2d888f4106",
+    "email": "newuser@example.com",
+    "role": "user",
+    "password": "$2a$12$L8v5oO4PqgE83S7yA3kE7eW5R7T8Y9U0I1O2P3Q4R5S6T7U8V9W0X",
+    "isProfileCompleted": false,
+    "photo": "default.jpg",
+    "interests": [],
+    "friends": []
+  }
+]
